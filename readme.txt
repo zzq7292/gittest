@@ -1,1 +1,2 @@
-hello
+hello;
+we are going to school
